@@ -8,6 +8,7 @@ use Illuminate\Contracts\Database\Eloquent\CastsAttributes;
 use Illuminate\Support\Str;
 use InvalidArgumentException;
 
+
 abstract class OrderState implements Castable
 {
     protected Order $order;
